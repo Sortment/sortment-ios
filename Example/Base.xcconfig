@@ -1,0 +1,5 @@
+// The key and host come from Config.xcconfig, which is not committed:
+// copy Config.example.xcconfig to Config.xcconfig and fill it in.
+SORTMENT_KEY =
+SORTMENT_HOST = https:/$()/app.sortment.com
+#include? "Config.xcconfig"

@@ -1,0 +1,4 @@
+// Copy to Config.xcconfig (not committed). `/$()/` keeps xcconfig from
+// reading `//` as a comment.
+SORTMENT_KEY = srt_pk_your_publishable_key
+SORTMENT_HOST = http:/$()/localhost:8090
