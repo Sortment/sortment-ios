@@ -51,7 +51,7 @@ final class ClientTests: XCTestCase {
         XCTAssertNotNil(identify["anonymousId"]?.nonEmptyString)
         XCTAssertEqual(identify["timestamp"], "2023-11-14T22:13:20.000Z")
         let context = try XCTUnwrap(identify["context"]?.object)
-        XCTAssertEqual(context["library"], ["name": "sortment-ios", "version": "0.2.0"])
+        XCTAssertEqual(context["library"], ["name": "sortment-ios", "version": "0.2.1"])
         XCTAssertEqual(context["os"], ["name": "ios", "version": "26.5"])
         XCTAssertEqual(context["app"], ["version": "1.0.0", "build": "1"])
         XCTAssertEqual(context["screen"], ["width": 402, "height": 874])

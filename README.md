@@ -21,11 +21,11 @@ React Native and Android SDKs.
 
 Swift Package Manager, from `https://github.com/Sortment/sortment-ios`. In
 Xcode: File → Add Package Dependencies…, paste the URL, choose "Up to Next
-Major Version" from 0.2.0 and add the `Sortment` product to the app target. Or
+Major Version" from 0.2.1 and add the `Sortment` product to the app target. Or
 in `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/Sortment/sortment-ios", from: "0.2.0")
+.package(url: "https://github.com/Sortment/sortment-ios", from: "0.2.1")
 // …
 .product(name: "Sortment", package: "sortment-ios")
 ```
@@ -65,7 +65,7 @@ Sortment.reset()
 Sortment.start(
     writeKey: "srt_pk_…",
     options: SortmentOptions(
-        apiHost: "https://app.sortment.com",
+        apiHost: "https://chat.sortment.com",
         flushIntervalSeconds: 10,          // send after this long…
         flushAt: 20,                       // …or once this many events wait
         autoCapture: AutoCapture(deepLinks: false),   // or .none
@@ -420,13 +420,13 @@ monorepo.
 2. Tag that commit on `prod2` and push the tag:
 
    ```bash
-   git tag ios-sdk-v0.2.0 origin/prod2
-   git push origin ios-sdk-v0.2.0
+   git tag ios-sdk-v0.2.1 origin/prod2
+   git push origin ios-sdk-v0.2.1
    ```
 
 `.github/workflows/publish-ios-sdk.yml` then checks that the tag matches
 `sdkVersion` and runs the tests. It then commits `packages/sdk-ios` as it is at
-the tag onto the mirror's `main` and tags that commit `0.2.0`: one commit per
+the tag onto the mirror's `main` and tags that commit `0.2.1`: one commit per
 release, without the monorepo's history. Customer apps pick the version up from
 that tag. A published tag is never moved, and the workflow refuses a version
 the mirror already has: fix a bad release with a new version.

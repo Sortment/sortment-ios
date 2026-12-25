@@ -55,7 +55,7 @@ final class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCent
         let info = Bundle.main.infoDictionary ?? [:]
         Sortment.start(
             writeKey: info["SortmentKey"] as? String ?? "",
-            options: SortmentOptions(apiHost: info["SortmentHost"] as? String ?? "https://app.sortment.com", debug: true)
+            options: SortmentOptions(apiHost: info["SortmentHost"] as? String ?? "https://chat.sortment.com", debug: true)
         )
         UNUserNotificationCenter.current().delegate = self
         if Shop.shared.userId != nil { Sortment.screen(Shop.shared.screen.name) }

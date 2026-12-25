@@ -123,7 +123,7 @@ public struct SortmentOptions: Equatable {
     public var debug: Bool
 
     public init(
-        apiHost: String = "https://app.sortment.com",
+        apiHost: String = "https://chat.sortment.com",
         app: AppInfo? = nil,
         flushIntervalSeconds: Double = 10,
         flushAt: Int = 20,

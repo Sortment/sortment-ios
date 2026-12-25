@@ -41,6 +41,10 @@ final class CoreTests: XCTestCase {
         XCTAssertEqual(JSON(any: ["d": Date(timeIntervalSince1970: 1_700_000_000)]), ["d": "2023-11-14T22:13:20.000Z"])
     }
 
+    func testEventsGoToTheProductionHostByDefault() {
+        XCTAssertEqual(SortmentOptions().apiHost, "https://chat.sortment.com")
+    }
+
     func testDestinationIdsMatchTheWebAndReactNativeSdks() {
         // Values from the TypeScript implementation.
         XCTAssertEqual(destinationId(apiHost: "https://app.sortment.com/", writeKey: "srt_pk_test"), "dc9e3de8")

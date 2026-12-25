@@ -2,7 +2,7 @@ import Foundation
 
 let campaignKey = "campaign"
 let libraryName = "sortment-ios"
-let sdkVersion = "0.2.0"
+let sdkVersion = "0.2.1"
 
 /// UTM parameters and ad click ids, stored as `context.campaign`.
 private let campaignParams = [
